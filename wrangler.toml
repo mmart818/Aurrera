@@ -1,4 +1,4 @@
-name = "gzn"
+name = "mi-bote"
 main = "worker.js"
 compatibility_date = "2025-06-01"
 
@@ -8,11 +8,11 @@ directory = "./public"
 binding = "ASSETS"
 
 # Base de datos. Crea el namespace con:
-#   npx wrangler kv namespace create GZN_KV
+#   npx wrangler kv namespace create BOTE_KV
 # y pega aquí el "id" que te devuelve.
 [[kv_namespaces]]
 binding = "GZN_KV"
-id = "PEGA_AQUI_EL_ID_DEL_NAMESPACE"
+id = "d15b48de504c4437825b5e122e21e202"
 
 [vars]
 TZ_NAME = "Europe/Madrid"
